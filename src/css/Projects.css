@@ -1,0 +1,62 @@
+.projects-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  border-radius: 8px;
+  padding: 16px;
+  border: 3px solid #3a3c3f;
+  background-color: #1f2022;
+  box-sizing: border-box;
+}
+
+.project-image {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+
+.project-title {
+  font-family: "Bungee", cursive;
+  font-size: 1.5rem;
+  text-align: center;
+}
+
+.project-description {
+  text-align: center;
+  font-family: "Comic Sans", cursive;
+  font-size: 16px;
+}
+
+.project-btn {
+  margin-top: 12px;
+  padding: 8px 16px;
+  background-color: #512a8a;
+  color: white;
+  border-radius: 4px;
+  text-decoration: none;
+  font-family: "Bungee", cursive;
+  transition: background-color 0.3s ease;
+}
+
+.project-btn:hover {
+  background-color: #ffd700;
+  color: black;
+}
+
+.projects-header {
+  text-align: center;
+  font-family: "Bungee", cursive;
+  font-size: 2rem;
+  margin-bottom: 24px;
+  color: black;
+}
+
+

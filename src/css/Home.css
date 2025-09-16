@@ -1,0 +1,95 @@
+.home-header {
+  display: flex;
+  flex-direction: row-reverse; /* Image on right, text on left */
+  justify-content: space-between;
+  align-items: center;
+  padding: 2rem;
+  max-width: 900px;
+  margin: 0 auto;
+  overflow-x: hidden;
+}
+
+.hero-img {
+  width: 400px; /* Increased size */
+  height: auto;
+  object-fit: cover;
+  box-shadow: none;
+  background: none;
+  padding-top: 2rem;
+  margin-bottom: 2rem;
+  max-width: 100%;
+}
+
+.home-header > div {
+  max-width: 350px; /* Tighter text container */
+}
+
+.home-header h1 {
+  margin: 0 0 1rem 0; /* Less space between lines */
+}
+
+.welcome {
+  opacity: 0;
+  animation: fadeIn 1s forwards;
+  animation-delay: 0.5s;
+  margin-top: -5rem;
+  padding-bottom: 1rem;
+  font-family: "Bungee", cursive;
+  font-size: 32px;
+  padding-left: 1rem;
+}
+
+.name {
+  opacity: 0;
+  animation: fadeIn 1s forwards;
+  animation-delay: 1.5s;
+  font-family: "Bungee", cursive;
+  margin-top: -5rem;
+  padding-right: 3rem;
+  padding-left: 1rem;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
+
+.welcome,
+.name {
+  background: linear-gradient(90deg, #512a8a, #ffd700, #434343);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+  margin: 0;
+}
+
+/* ...existing code... */
+
+@media (max-width: 700px) {
+  .home-header {
+    flex-direction: column;
+    text-align: center;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    padding: 2rem 1rem;
+    gap: 1.5rem; /* Reduce gap for smaller screens */
+  }
+  .hero-img {
+    width: 80vw;
+    margin-bottom: 1rem;
+    padding-top: 0;
+  }
+  .home-header > div {
+    max-width: 95vw;
+    margin: 0 auto;
+  }
+  .welcome,
+  .name {
+    font-size: 24px; /* Smaller text for mobile */
+    margin-top: -2rem;
+    padding-right: 0;
+  }
+}
